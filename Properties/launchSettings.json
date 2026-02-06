@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "Webbshoppen": {
+      "commandName": "Project"
+    },
+    "Container (Dockerfile)": {
+      "commandName": "Docker"
+    }
+  }
+}
